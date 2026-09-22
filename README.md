@@ -1,12 +1,3 @@
-# SNU Formula Brand Kit
+# 이전된 저장소
 
-외부에 공개할 수 있도록 승인된 SNU Formula 브랜드 자료입니다.
-
-## Structure
-
-- `guidelines/`: 브랜드 원칙과 사용 가이드
-- `logos/primary/`: 기본 로고
-- `logos/monochrome/`: 단색·어두운 배경용 로고
-
-제3자 상표, 스폰서 협상 자료, 작업 중인 시안은 이 Repository에 올리지 않습니다.
-
+현재 작업 자료는 [business/brand-kit](https://github.com/SNU-Formula/business/tree/main/brand-kit)로 옮겼습니다. 접근 권한이 있는 팀원만 열 수 있습니다. 이 저장소는 이전 이력 보관용이며 새 작업은 business에서 진행합니다.
